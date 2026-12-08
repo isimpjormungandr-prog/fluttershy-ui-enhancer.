@@ -1,0 +1,49 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "fluttershy.ui-enhancer",
+	"name": "Fluttershy UI Enhancer",
+	"version": "v1.0.0",
+	"developer": "Fluttershy Pack",
+	"description": "Repaints the interface colours Geometry Dash builds in code - list rows, menu backdrops, the garage backdrop, progress bars and the green utility buttons - onto the Fluttershy pink and yellow. The texture pack does the artwork; this does the rest.",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"default": true,
+			"name": "Enable the enhancer",
+			"description": "Master switch. With this off the mod does nothing at all, so it can be left installed and disabled per save."
+		},
+		"backgrounds": {
+			"type": "bool",
+			"default": true,
+			"name": "Pastel menu backdrops",
+			"description": "Replaces the blue online / search / level-info backdrop with a pink gradient. The vanilla backdrop sprite is hidden, not recoloured, so the pack's own art is never multiplied twice."
+		},
+		"garage-background": {
+			"type": "bool",
+			"default": true,
+			"name": "Pastel garage backdrop",
+			"description": "Removes the dark tint the Icon Kit puts over its sky strip and puts a pink gradient behind it, so the garage reads as pastel pink instead of mauve."
+		},
+		"list-rows": {
+			"type": "bool",
+			"default": true,
+			"name": "Pink list rows",
+			"description": "The brown rows Geometry Dash fills into every level list, leaderboard and achievement list become alternating pink shades."
+		},
+		"green-ui": {
+			"type": "bool",
+			"default": true,
+			"name": "Pink and yellow progress",
+			"description": "The green normal-mode progress bar becomes pink and the cyan practice bar becomes yellow. Green general-purpose buttons become pink too. Gameplay objects are never touched."
+		},
+		"level-select-wash": {
+			"type": "bool",
+			"default": true,
+			"name": "Soften official level art",
+			"description": "Washes the very saturated official level-selection background toward pink so it sits with the rest of the pack."
+		}
+	}
+}

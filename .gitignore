@@ -1,0 +1,16 @@
+# Geode / CMake build output
+build/
+build-*/
+.geode/
+*.dll
+*.pdb
+*.lib
+*.obj
+*.exp
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+.vs/
+.vscode/
+.DS_Store
